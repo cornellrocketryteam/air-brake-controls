@@ -1,0 +1,16 @@
+[package]
+name = "controller_in_rust_v4"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = []
+std = []
+
+[dependencies]
+libm = { version = "0.2", default-features = false }
+
+[dev-dependencies]
+# Only for examples/bench_v4.rs, which times the old v3 predictor for comparison.
+# Not part of the flight build.
+controller_in_rust_v3 = { path = "../controller_in_rust_v3", features = ["std"] }
