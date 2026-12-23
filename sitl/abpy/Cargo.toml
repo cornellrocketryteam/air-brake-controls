@@ -1,0 +1,13 @@
+[package]
+name = "abpy"
+version = "0.2.0"
+edition = "2021"
+
+[lib]
+name = "abpy"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module", "abi3-py38"] }
+controller_in_rust_v3 = { path = "../../controller_in_rust_v3", features = ["std"] }
+controller_in_rust_v4 = { path = "../../controller_in_rust_v4", features = ["std"] }
